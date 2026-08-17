@@ -8,7 +8,7 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 About Me 
 
 * 🌱 Currently learning **Advanced MERN Stack & AI-Powered Full Stack Development**
 * 💻 Solving DSA problems using **Java**
